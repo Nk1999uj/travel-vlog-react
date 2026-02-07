@@ -4,10 +4,9 @@ export default function Header(){
         <nav>
             <div className="navigation">
                 <ul>
-                    <li><a href="#">School Trip</a></li>
-                    <li><a href="#">College Trip</a></li>
-                    <li><a href="#">Bachelor's Trip</a></li>
-                    <li><a href="#">Family Trip</a></li>
+                    <li><a href="#">All Trips</a></li>
+                    <li><a href="#">Destined Trips</a></li>
+                    
                 </ul>
             </div>
         </nav>
